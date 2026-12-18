@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Privacy Policy – Mini Mealie</title>
+        <meta
+            name="description"
+            content="What data the Mini Mealie browser extension and website handle, where it goes, and how to delete it."
+        />
+        <link rel="canonical" href="https://mini-mealie.shaplabs.org/privacy/" />
+        <link rel="icon" type="image/svg+xml" href="/128.svg" />
+        <style>
+            :root {
+                color-scheme: light dark;
+                --bg: #fff;
+                --fg: #18181b;
+                --muted: #62626b;
+                --line: #e4e4e7;
+                --link: #a34a16;
+            }
+            @media (prefers-color-scheme: dark) {
+                :root {
+                    --bg: #0c0a09;
+                    --fg: #f2f2f2;
+                    --muted: #a1a1aa;
+                    --line: #34302d;
+                    --link: #f0945a;
+                }
+            }
+            body {
+                margin: 0;
+                background: var(--bg);
+                color: var(--fg);
+                font:
+                    17px/1.6 system-ui,
+                    sans-serif;
+            }
+            main {
+                max-width: 42rem;
+                margin: 0 auto;
+                padding: 2.5rem 1.25rem 4rem;
+            }
+            h1 {
+                margin: 1.5rem 0 0.25rem;
+                font-size: 2rem;
+                line-height: 1.2;
+            }
+            h2 {
+                margin: 2.5rem 0 0.5rem;
+                font-size: 1.3rem;
+            }
+            a {
+                color: var(--link);
+            }
+            li {
+                margin: 0.5rem 0;
+            }
+            .updated {
+                margin-top: 0;
+                color: var(--muted);
+            }
+            .scroll {
+                overflow-x: auto;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 0.95rem;
+            }
+            th,
+            td {
+                padding: 0.6rem 0.75rem 0.6rem 0;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <a href="/">Mini Mealie</a>
+            <h1>Privacy Policy</h1>
+            <p class="updated">Last updated: December 18, 2026</p>
+
+            <p>
+                Mini Mealie is a browser extension that saves recipes from web pages to a Mealie
+                server you choose. The extension sends your data only to that server. The developer
+                does not receive it, and the extension contains no analytics, ads or tracking.
+            </p>
+
+            <h2>What the extension handles</h2>
+            <div class="scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Data</th>
+                            <th>Why</th>
+                            <th>Where it goes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mealie server address, API token and username</td>
+                            <td>To connect to your Mealie account</td>
+                            <td>
+                                Saved in your browser. The token is sent to your Mealie server with
+                                each request.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Addresses (URLs) of pages you open</td>
+                            <td>To check for a recipe, warn about duplicates and import</td>
+                            <td>
+                                Your Mealie server. See
+                                <a href="#scanning">Automatic scanning</a>.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Page content (HTML)</td>
+                            <td>To import a recipe in HTML mode</td>
+                            <td>
+                                Your Mealie server, only when you choose to create a recipe in HTML
+                                mode. This is the whole page as you see it, including anything
+                                personal shown on it.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Recipes, recipe searches and shopping lists</td>
+                            <td>To find duplicates and add recipes to a shopping list</td>
+                            <td>Exchanged with your Mealie server</td>
+                        </tr>
+                        <tr>
+                            <td>Your extension settings</td>
+                            <td>To remember your choices</td>
+                            <td>Saved in your browser</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Activity log: the last 300 events, which can include page addresses
+                                (without the part after “?” or “#”), recipe names, your server
+                                address and your username
+                            </td>
+                            <td>So you can see what the extension did and troubleshoot</td>
+                            <td>Saved in your browser and never sent anywhere</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="scanning">Automatic scanning</h2>
+            <p>
+                Once you connect a server, URL mode with Automatic scanning is the default. In this
+                mode, the extension sends the full address of each web page you open or switch to
+                to your Mealie server, which checks it for a recipe. It skips browser pages and
+                addresses it recognizes as local or private.
+            </p>
+            <p>
+                To stop this, open the extension and choose <strong>Manual</strong>. Page addresses
+                are then sent only when you ask to create a recipe. HTML mode does not scan
+                automatically either.
+            </p>
+
+            <h2>Sharing</h2>
+            <p>
+                Your data is not sold, and it is not shared with anyone other than the Mealie server
+                you configure. If someone else runs that server, they can see what is sent to it and
+                their own practices apply. To read a recipe, your Mealie server may contact the
+                recipe’s website.
+            </p>
+
+            <h2>Storage and security</h2>
+            <ul>
+                <li>
+                    Your server address, token, username and settings are kept in browser storage.
+                    If browser sync is on, your browser provider (such as Google or Mozilla) may
+                    also sync them between your devices.
+                </li>
+                <li>
+                    Connections use HTTPS by default. You can choose HTTP, for example for a server
+                    on your home network, but data sent over HTTP, including your token, is not
+                    encrypted. Use HTTPS for any server reached over the internet.
+                </li>
+            </ul>
+
+            <h2>Deleting your data</h2>
+            <ul>
+                <li>
+                    <strong>Disconnect Server</strong> in the extension removes your server address,
+                    token, username and settings.
+                </li>
+                <li>
+                    <strong>Clear All</strong> on the extension’s logs page deletes the activity
+                    log.
+                </li>
+                <li>
+                    Uninstalling the extension removes what it stored on that device. Use Disconnect
+                    Server first if you use browser sync.
+                </li>
+                <li>You manage recipes and API tokens in Mealie itself.</li>
+            </ul>
+
+            <h2>Limited Use</h2>
+            <p>
+                Mini Mealie’s use of information complies with the
+                <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use"
+                    >Chrome Web Store User Data Policy</a
+                >, including the Limited Use requirements. Data is used only to provide the recipe
+                features described here. It is never used for advertising or to determine
+                creditworthiness, and the developer cannot read it.
+            </p>
+
+            <h2>This website</h2>
+            <p>
+                This part is about mini-mealie.shaplabs.org, not the extension. The home page uses
+                Google Analytics to measure visits, which sets cookies and shares usage data with
+                Google. If you subscribe to updates, your email address is stored with Amazon Web Services and Resend, our email provider, and used only to send those updates. You can unsubscribe from any update email. To have your address deleted, use the contact below.
+            </p>
+
+            <h2>Changes and contact</h2>
+            <p>
+                Changes to this policy will be posted on this page with a new date. For questions or
+                requests, email <a href="mailto:atom@shaplabs.net">atom@shaplabs.net</a>.
+            </p>
+        </main>
+    </body>
+</html>

@@ -46,7 +46,7 @@ const FAQList: FAQProps[] = [
     },
     {
         question: 'Is my data safe with Mini Mealie?',
-        answer: 'Yes, Mini Mealie does not store any of your data. It simply acts as a frontend interface to interact with your Mealie instance, which handles all data storage and management.',
+        answer: 'Mini Mealie sends your data only to the Mealie server you connect. Your server address, API token, settings and a short activity log are saved in your browser, and the developer never receives them. See the privacy policy linked at the bottom of this page for details.',
         value: 'item-5',
     },
 ];
