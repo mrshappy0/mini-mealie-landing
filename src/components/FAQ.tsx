@@ -1,3 +1,4 @@
+import { ReactNode } from 'react';
 import { toast } from 'react-toastify';
 
 import {
@@ -9,7 +10,7 @@ import {
 
 interface FAQProps {
     question: string;
-    answer: string;
+    answer: ReactNode;
     value: string;
 }
 
@@ -46,7 +47,17 @@ const FAQList: FAQProps[] = [
     },
     {
         question: 'Is my data safe with Mini Mealie?',
-        answer: 'Mini Mealie sends your data only to the Mealie server you connect. Your server address, API token, settings and a short activity log are saved in your browser, and the developer never receives them. See the privacy policy linked at the bottom of this page for details.',
+        answer: (
+            <>
+                Mini Mealie sends your data only to the Mealie server you connect. Your server
+                address, API token, settings and a short activity log are saved in your browser, and
+                the developer never receives them. See the{' '}
+                <a href="/privacy/" className="text-primary underline underline-offset-4">
+                    privacy policy
+                </a>{' '}
+                for details.
+            </>
+        ),
         value: 'item-5',
     },
 ];
