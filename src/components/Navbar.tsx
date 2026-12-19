@@ -39,6 +39,10 @@ export const routeList: RouteProps[] = [
         href: '#faq',
         label: 'FAQ',
     },
+    {
+        href: '/privacy/',
+        label: 'Privacy',
+    },
 ];
 
 export const Navbar = () => {
@@ -109,13 +113,13 @@ export const Navbar = () => {
                     </span>
 
                     {/* desktop */}
-                    <nav className="hidden md:flex gap-2">
+                    <nav className="hidden md:flex lg:gap-2">
                         {routeList.map((route: RouteProps, i) => (
                             <a
                                 rel="noreferrer noopener"
                                 href={route.href}
                                 key={i}
-                                className={`text-[17px] ${buttonVariants({
+                                className={`text-[17px] md:px-2 lg:px-4 ${buttonVariants({
                                     variant: 'ghost',
                                 })}`}
                             >

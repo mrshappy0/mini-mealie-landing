@@ -101,9 +101,6 @@ export const Footer = () => {
             </section>
             <section className="container pb-14 text-center">
                 <h3>&copy; {new Date().getFullYear()} Mini Mealie. All rights reserved.</h3>
-                <a href="/privacy/" className="opacity-60 hover:opacity-100">
-                    Privacy Policy
-                </a>
             </section>
         </footer>
     );
